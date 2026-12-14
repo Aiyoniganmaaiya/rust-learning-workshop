@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6f2">
+  <meta name="description" content="用简单的话、清楚的练习和真实项目，循序渐进地学习 Rust。">
+  <title>Rust 小工坊 — 从第一行代码到能独立做项目</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Rust 小工坊首页">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="brand-name">rust<span>小工坊</span></span>
+      </a>
+      <nav class="top-nav" aria-label="主要导航">
+        <button class="nav-tab active" data-view="learn">学习路线</button>
+        <button class="nav-tab" data-view="projects">项目工坊</button>
+        <button class="nav-tab" data-view="glossary">词语小抄</button>
+      </nav>
+      <div class="top-actions">
+        <label class="search-box" aria-label="搜索课程和词语">
+          <span aria-hidden="true">⌕</span>
+          <input id="global-search" type="search" placeholder="找课程、概念…" autocomplete="off">
+          <kbd>⌘ K</kbd>
+        </label>
+        <button id="reset-progress" class="icon-button" title="清空学习进度" aria-label="清空学习进度">↺</button>
+        <div class="avatar" title="今天也在进步">小</div>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <aside class="sidebar" aria-label="课程导航">
+        <div class="sidebar-top">
+          <p class="eyebrow">你的 Rust 路线</p>
+          <div class="overall-progress"><span id="progress-label">0 / 36 课</span><span id="progress-percent">0%</span></div>
+          <div class="progress-track"><span id="progress-bar"></span></div>
+        </div>
+        <div id="stage-list" class="stage-list"></div>
+        <div class="sidebar-bottom">
+          <div class="streak-card"><span class="streak-icon">✦</span><div><strong id="streak-count">0 天</strong><small>慢慢来，也算前进</small></div></div>
+          <p class="sidebar-note">每一课都可以重来。<br>看不懂就换个例子。</p>
+        </div>
+      </aside>
+
+      <main id="main-view" class="main-view" tabindex="-1"></main>
+      <aside id="coach-panel" class="coach-panel" aria-label="学习辅助"></aside>
+    </div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <footer class="site-footer"><span>Rust 小工坊 · 把难的东西，拆成小步</span><a href="https://github.com/Aiyoniganmaaiya/oi_road" target="_blank" rel="noreferrer">教学形式灵感参考 ↗</a></footer>
+  </div>
+  <script src="course.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
