@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.png" alt="Rust 小工坊" width="480"></p>
+
 # Rust 小工坊
 
 面向零基础学习者的中文 Rust 交互课程网站。课程用短句、生活类比、可编辑示例、练习提示和理解检查，把 Rust 从第一行代码逐步讲到能搭建中级项目。

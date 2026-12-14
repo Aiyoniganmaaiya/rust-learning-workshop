@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-labelledby="title desc">
+  <title id="title">Rust 小工坊</title><desc id="desc">Rust learning workshop logo with a friendly green code workshop mark.</desc>
+  <rect width="640" height="220" rx="32" fill="#f5f6f2"/>
+  <g transform="translate(44 40)">
+    <rect width="140" height="140" rx="38" fill="#236d51" transform="rotate(-8 70 70)"/>
+    <path d="M45 72 29 88l16 16M95 72l16 16-16 16" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="61" y="48" width="12" height="57" rx="6" fill="#c8ef78" transform="rotate(-8 67 76)"/>
+    <rect x="81" y="58" width="12" height="47" rx="6" fill="#c8ef78" transform="rotate(-8 87 81)" opacity=".8"/>
+  </g>
+  <text x="218" y="112" font-family="Arial,'Noto Sans SC',sans-serif" font-size="54" font-weight="800" fill="#1c2522">rust</text>
+  <text x="330" y="112" font-family="Arial,'Noto Sans SC',sans-serif" font-size="48" font-weight="700" fill="#236d51">小工坊</text>
+  <text x="220" y="158" font-family="Arial,'Noto Sans SC',sans-serif" font-size="18" letter-spacing="2" fill="#7e8983">从第一行代码，到自己的 Rust 项目</text>
+</svg>

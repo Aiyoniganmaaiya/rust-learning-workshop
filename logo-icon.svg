@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Rust 小工坊">
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="#236d51" transform="rotate(-8 32 32)"/>
+  <path d="m23 25-7 7 7 7m18-14 7 7-7 7" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="29" y="18" width="5" height="28" rx="2.5" fill="#c8ef78" transform="rotate(-8 31.5 32)"/>
+  <rect x="37" y="23" width="5" height="23" rx="2.5" fill="#c8ef78" opacity=".8" transform="rotate(-8 39.5 34.5)"/>
+</svg>
